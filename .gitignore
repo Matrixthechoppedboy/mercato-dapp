@@ -9,8 +9,6 @@ out/
 next-env.d.ts
 
 # Environment variables (never commit secrets)
-.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -38,3 +36,4 @@ tsconfig.tsbuildinfo
 branch_structure.json
 temp_auto_push.bat
 temp_interactive_push.bat
+config.bat
