@@ -8,6 +8,7 @@ const nextConfig = {
         pathname: '/storage/v1/object/public/**',
       },
     ],
+    unoptimized: false,
   },
   experimental: {
     optimizePackageImports: [
@@ -25,4 +26,4 @@ const nextConfig = {
   },
 }
 
-export default nextConfig
+export default nextConfig;
